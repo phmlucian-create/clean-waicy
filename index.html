@@ -8,6 +8,7 @@
     <title>Clean Waicy | Limpeza e Higienização</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -26,11 +27,8 @@
             <a href="#servicos">Serviços</a>
             <a href="#contato">Contato</a>
         </nav>
-
-        <a class="btn-header"
-           href="https://wa.me/5554981377106">
-            WhatsApp
-        </a>
+        <a class="btn-header link-whatsapp" id="btnWhatsAppHeader" href="#"
+        data-mensagem="Olá! Acessei o site da Clean Waicy e gostaria de mais informações." target="_blank">WhatsApp</a>
     </header>
 
     <!-- BANNER -->
@@ -47,10 +45,8 @@
                 Cuidamos da limpeza e higienização dos seus
                 estofados com qualidade e confiança.
             </p>
-
-            <a href="#servicos" class="btn-primary">
-                Conheça nossos preços
-            </a>
+            <a href="#" class="btn-primary link-whatsapp" 
+            data-mensagem="Olá! Gostaria de conhecer ospreçps dos serviços da Clean Waicy." target="_blank" rel="noopener noreferrer">Conheça nossos preços</a>
         </div>
 
         <div class="hero-image">
@@ -83,19 +79,19 @@
             <div class="price-card">
                 <div class="service-icon">🧽</div>
                 <h3>Limpeza simples</h3>
-                <strong>R$ 150</strong>
+                <strong>R$ 150,00</strong>
             </div>
 
             <div class="price-card">
                 <div class="service-icon">🛋️</div>
                 <h3>Sofá médio</h3>
-                <strong>R$ 170</strong>
+                <strong>R$ 170,00</strong>
             </div>
 
             <div class="price-card">
                 <div class="service-icon">✨</div>
                 <h3>Muito sujo</h3>
-                <strong>R$ 190</strong>
+                <strong>R$ 190,00</strong>
             </div>
 
             <div class="price-card">
@@ -130,14 +126,14 @@
             <article class="service-card">
                 <div class="service-icon">🪑</div>
                 <h3>Cadeiras</h3>
-                <strong>R$ 35</strong>
+                <strong>R$ 35,00</strong>
                 <p>cada</p>
             </article>
 
             <article class="service-card">
                 <div class="service-icon">🛋️</div>
                 <h3>Poltronas</h3>
-                <strong>R$ 70</strong>
+                <strong>R$ 70,00</strong>
                 <p>cada</p>
             </article>
 
@@ -147,17 +143,17 @@
                 <p class="observation">Somente parte de cima</p>
 
                 <ul>
-                    <li>Solteiro <strong>R$ 80</strong></li>
-                    <li>Casal <strong>R$ 150</strong></li>
-                    <li>Queen <strong>R$ 170</strong></li>
-                    <li>King <strong>R$ 190</strong></li>
+                    <li>Solteiro <strong>R$ 80,00</strong></li>
+                    <li>Casal <strong>R$ 150,00</strong></li>
+                    <li>Queen <strong>R$ 170,00</strong></li>
+                    <li>King <strong>R$ 190,00</strong></li>
                 </ul>
             </article>
 
             <article class="service-card">
                 <div class="service-icon">🧹</div>
                 <h3>Tapetes</h3>
-                <strong>R$ 30</strong>
+                <strong>R$ 30,00</strong>
                 <p>por metro</p>
             </article>
 
@@ -166,12 +162,12 @@
                 <h3>Interior de veículos</h3>
 
                 <p>Somente bancos</p>
-                <strong>R$ 150</strong>
+                <strong>R$ 150,00</strong>
 
                 <div class="vehicle-divider"></div>
 
                 <p>Limpeza completa</p>
-                <strong>R$ 230</strong>
+                <strong>R$ 230,00</strong>
             </article>
 
         </div>
@@ -191,9 +187,8 @@
                 Entre em contato conosco!
             </p>
 
-            <a class="whatsapp-button"
-               href="https://wa.me/5554981377106"
-               target="_blank">
+            <a class="whatsapp-button link-whatsapp" id="btnContato" href="#" data-mensagem="Olá! Gostaria de fazer um orçamento com a Clean Waicy."
+               target="_blank" rel="noopener noreferrer">
                 ☎ (54) 98137-7106
             </a>
         </div>
@@ -216,6 +211,11 @@
     <footer>
         <h2>Clean <span>Waicy</span></h2>
         <p>Limpeza e Higienização</p>
+
+        <div class="social-links">
+            <a id="linkInstagram" href="https://www.instagram.com/cleanwaicy.estofados?jplx=WMl2cGZuenaA2bWoxdQ%3D%3D" target="_black" rel="noopener noreferrer" aria-label="instagram da Clean Waicy" aria-hidden="true"> 📸 </span>Instagram</a>
+
+        </div>
         <p>© 2026 Clean Waicy. Todos os direitos reservados.</p>
     </footer>
 

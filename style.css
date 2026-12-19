@@ -605,3 +605,16 @@ footer p {
         font-size: 17px;
     }
 }
+
+.service-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
